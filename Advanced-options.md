@@ -14,4 +14,4 @@ options = {
   }
 }
 ```
-encryptionScheme.hash, encryptionScheme.mfg and signingScheme.saltLength don't work in `node` environment
+> *NOTICE:* encryptionScheme.hash, encryptionScheme.mfg and signingScheme.saltLength don't work in `node` environment
