@@ -1,1 +1,1 @@
-Welcome to the node-rsa wiki!
+Documentation: https://github.com/rzcoder/node-rsa/blob/master/README.md
