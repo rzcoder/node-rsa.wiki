@@ -14,4 +14,15 @@ options = {
   }
 }
 ```
+
+```javascript
+options = {
+  encryptionScheme: {
+    scheme:'pkcs1',
+      encryptionScheme:{
+      padding: constants.RSA_NO_PADDING
+    }
+  }
+}
+```
 > *NOTICE:* encryptionScheme.hash, encryptionScheme.mfg and signingScheme.saltLength don't work in `node` environment
