@@ -19,9 +19,7 @@ options = {
 options = {
   encryptionScheme: {
     scheme:'pkcs1',
-      encryptionScheme:{
-      padding: constants.RSA_NO_PADDING
-    }
+    padding: constants.RSA_NO_PADDING
   }
 }
 ```
